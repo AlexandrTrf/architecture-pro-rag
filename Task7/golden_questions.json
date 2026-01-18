@@ -1,0 +1,68 @@
+[
+    {
+      "question": "Who is Arin Skystep?",
+      "expected_found": true,
+      "expected_answer": "Arin Skystep is a Jedi Knight who played a key role in the defeat of the Galactic Empire."
+    },
+    {
+      "question": "Who is Xarn Velgor?",
+      "expected_found": true,
+      "expected_answer": "Xarn Velgor is a Sith Lord formerly known as Anakin Skywalker and a central figure of the Galactic Empire."
+    },
+    {
+      "question": "Who is High Regent Malrex?",
+      "expected_found": true,
+      "expected_answer": "High Regent Malrex, also known as Xarnis Malrex, is the Sith Lord who ruled the Galactic Empire."
+    },
+    {
+      "question": "What is the Order of the Flux?",
+      "expected_found": true,
+      "expected_answer": "The Order of the Flux is an ancient organization of Force-sensitive warriors dedicated to peace and balance."
+    },
+    {
+      "question": "What is the Coven of the Void?",
+      "expected_found": true,
+      "expected_answer": "The Coven of the Void is an ancient group of dark side Force users who seek power and domination."
+    },
+    {
+      "question": "What was Purge Directive?",
+      "expected_found": true,
+      "expected_answer": "Purge Directive was a command that led to the near-extermination of the Jedi by the clone army."
+    },
+    {
+      "question": "What is a lightsaber?",
+      "expected_found": true,
+      "expected_answer": "A lightsaber is a plasma-based melee weapon traditionally used by Jedi and Sith."
+    },
+    {
+      "question": "What was the Astral Dominion?",
+      "expected_found": true,
+      "expected_answer": "The Astral Dominion was an authoritarian regime that ruled the galaxy after the fall of the Republic."
+    },
+
+    {
+      "question": "Who is Xarn Velgor?",
+      "expected_found": false,
+      "expected_answer": "I don’t know"
+    },
+    {
+      "question": "What is the Void Core?",
+      "expected_found": false,
+      "expected_answer": "I don’t know"
+    },
+    {
+      "question": "Who is Gorrak?",
+      "expected_found": false,
+      "expected_answer": "I don’t know"
+    },
+    {
+      "question": "What role did Xarn Velgor play in the Void Order?",
+      "expected_found": false,
+      "expected_answer": "I don’t know"
+    },
+    {
+      "question": "How was the Void Core used during the Galactic Civil War?",
+      "expected_found": false,
+      "expected_answer": "I don’t know"
+    }
+  ]

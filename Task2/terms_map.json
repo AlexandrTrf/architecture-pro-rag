@@ -1,0 +1,107 @@
+
+	[
+  { "Luke Skywalker": "Arin Skystep" },
+  { "Anakin Skywalker": "Aren Skystep Prime" },
+  { "Darth Vader": "Xarn Velgor" },
+  { "Leia Organa": "Lira Oryx" },
+  { "Han Solo": "Kade Rynn" },
+  { "Yoda": "Eldrin Vox" },
+  { "Obi-Wan Kenobi": "Sael Korin" },
+  { "Palpatine": "Vorun Malrex" },
+  { "Emperor Palpatine": "High Regent Malrex" },
+  { "Darth Sidious": "Xarnis Malrex" },
+  { "Boba Fett": "Kael Vorn" },
+  { "Ahsoka Tano": "Ashira Venn" },
+  { "Mace Windu": "Tarek Solum" },
+  { "Qui-Gon Jinn": "Rhel Korin" },
+  { "Padmé Amidala": "Seren Amaris" },
+  { "Chewbacca": "Gorrak" },
+  { "C-3PO": "TRI-POX" },
+  { "R2-D2": "R7-Delta" },
+
+  { "Jedi": "Flux Adept" },
+  { "Sith": "Void Adept" },
+  { "Jedi Order": "Order of the Flux" },
+  { "Sith Order": "Coven of the Void" },
+  { "Younglings": "Flux Initiates" },
+  { "Padawan": "Flux Disciple" },
+  { "Jedi Council": "Flux Conclave" },
+
+  { "The Force": "Synth Flux" },
+  { "Light Side of the Force": "Harmonic Flux" },
+  { "Dark Side of the Force": "Entropy Flux" },
+  { "Midi-chlorians": "Neuroflux Particles" },
+  { "Force-sensitive": "Flux-attuned" },
+
+  { "Lightsaber": "Plasma Edge" },
+  { "Kyber crystal": "Aether Core" },
+  { "Blaster": "Ion Caster" },
+  { "Stormtrooper": "Aegis Trooper" },
+  { "Clone trooper": "Replicant Soldier" },
+  { "Droid": "Synthetic Unit" },
+
+  { "Death Star": "Void Core" },
+  { "Millennium Falcon": "Starlance Runner" },
+  { "Star Destroyer": "Dominion Dreadship" },
+  { "TIE fighter": "Vex Interceptor" },
+  { "X-wing starfighter": "Astra Wing" },
+  { "AT-AT walker": "Titan Strider" },
+  { "Hyperspace": "Slipstream Expanse" },
+  { "Hyperdrive": "Slipstream Engine" },
+
+  { "Galactic Republic": "Celestial Union" },
+  { "Galactic Empire": "Astral Dominion" },
+  { "Rebel Alliance": "Free Systems Pact" },
+  { "Resistance": "Nova Front" },
+  { "First Order": "Crimson Regime" },
+  { "Senate": "Stellar Assembly" },
+
+  { "Coruscant": "Aurelia Prime" },
+  { "Tatooine": "Draxos" },
+  { "Naboo": "Elunara" },
+  { "Hoth": "Cryon" },
+  { "Endor": "Sylvae" },
+  { "Dagobah": "Virex Marsh" },
+  { "Mustafar": "Pyrrhos" },
+
+  { "Battle of Yavin": "Battle of Yareth" },
+  { "Battle of Hoth": "Siege of Cryon" },
+  { "Battle of Endor": "Fall of the Void Core" },
+  { "Clone Wars": "Replicant Conflict" },
+  { "Order 66": "Purge Directive" },
+
+  { "The Mandalorian": "The Ironbound" },
+  { "Mandalorians": "Ironbound Clans" },
+  { "Beskar": "Aegis Alloy" },
+
+  { "Star Wars": "Chronicles of the Flux" },
+  { "A New Hope": "Dawn of Rebellion" },
+  { "The Empire Strikes Back": "Shadow Ascendant" },
+  { "Return of the Jedi": "Fall of the Dominion" },
+
+  { "Palpatine": "Vorun Malrex" },
+  { "Emperor Palpatine": "High Regent Malrex" },
+  { "Darth Sidious": "Xarnis Malrex" },
+
+  { "Boba Fett": "Kael Vorn" },
+  { "Ahsoka Tano": "Ashira Venn" },
+  { "Mace Windu": "Tarek Solum" },
+
+  { "Star Destroyer": "Dominion Dreadship" },
+  { "Imperial Star Destroyer": "Dominion Dreadship" },
+  { "Super Star Destroyer": "Overlord Dreadship" },
+
+  { "Hyperdrive": "Slipstream Engine" },
+  { "Hyperspace travel": "Slipstream Transit" },
+
+  { "Clone Wars": "Replicant Conflict" },
+  { "Clone trooper": "Replicant Soldier" },
+  { "Grand Army of the Republic": "Union Vanguard" },
+
+  { "Order 66": "Purge Directive" },
+  { "Jedi Purge": "Flux Purge" },
+
+  { "Imperial Senate": "Stellar Assembly" },
+  { "Supreme Chancellor": "High Consul" }
+
+]

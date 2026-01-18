@@ -1,0 +1,130 @@
+2026-01-14 21:16:35,320 | INFO | === Indexing started ===
+2026-01-14 21:16:35,322 | INFO | Use pytorch device_name: cpu
+2026-01-14 21:16:35,323 | INFO | Load pretrained SentenceTransformer: sentence-transformers/multi-qa-mpnet-base-dot-v1
+2026-01-14 21:16:39,015 | INFO | Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-01-14 21:16:39,317 | INFO | ADD new file: Ahsoka_Tano.txt
+2026-01-14 21:18:14,181 | INFO | ADD new file: Anakin_Skywalker.txt
+2026-01-14 21:21:20,306 | INFO | ADD new file: AT-AT_walker.txt
+2026-01-14 21:21:27,598 | INFO | ADD new file: Battle_of_Endor.txt
+2026-01-14 21:21:46,069 | INFO | ADD new file: Battle_of_Hoth.txt
+2026-01-14 21:21:57,001 | INFO | ADD new file: Battle_of_Yavin.txt
+2026-01-14 21:22:04,196 | INFO | ADD new file: Boba_Fett.txt
+2026-01-14 21:22:56,080 | INFO | ADD new file: C-3PO.txt
+2026-01-14 21:23:32,095 | INFO | ADD new file: Chewbacca.txt
+2026-01-14 21:24:10,147 | INFO | ADD new file: Clone_Wars.txt
+2026-01-14 21:25:12,723 | INFO | ADD new file: Darth_Vader.txt
+2026-01-14 21:29:04,787 | INFO | ADD new file: Death_Star.txt
+2026-01-14 21:29:06,875 | INFO | ADD new file: Galactic_Empire.txt
+2026-01-14 21:30:25,532 | INFO | ADD new file: Han_Solo.txt
+2026-01-14 21:31:54,176 | INFO | ADD new file: Hyperdrive.txt
+2026-01-14 21:31:59,785 | INFO | ADD new file: Hyperspace.txt
+2026-01-14 21:32:02,418 | INFO | ADD new file: Jedi_Order.txt
+2026-01-14 21:32:48,375 | INFO | ADD new file: Leia_Organa.txt
+2026-01-14 21:34:28,388 | INFO | ADD new file: Lightsaber.txt
+2026-01-14 21:34:41,199 | INFO | ADD new file: Luke_Skywalker.txt
+2026-01-14 21:37:02,437 | INFO | ADD new file: Mace_Windu.txt
+2026-01-14 21:37:43,355 | INFO | ADD new file: Millennium_Falcon.txt
+2026-01-14 21:38:03,958 | INFO | ADD new file: Obi-Wan_Kenobi.txt
+2026-01-14 21:39:54,688 | INFO | ADD new file: Order_66.txt
+2026-01-14 21:40:07,289 | INFO | ADD new file: Palpatine.txt
+2026-01-14 21:41:34,746 | INFO | ADD new file: R2-D2.txt
+2026-01-14 21:42:17,120 | INFO | ADD new file: Republic.txt
+2026-01-14 21:42:50,917 | INFO | ADD new file: Star_Destroyer.txt
+2026-01-14 21:42:54,245 | INFO | ADD new file: Stormtrooper.txt
+2026-01-14 21:43:16,402 | INFO | ADD new file: The_Clone_Wars_(TV_series).txt
+2026-01-14 21:43:21,762 | INFO | ADD new file: The_Force.txt
+2026-01-14 21:43:38,174 | INFO | ADD new file: The_Mandalorian.txt
+2026-01-14 21:43:42,936 | INFO | ADD new file: TIE_fighter.txt
+2026-01-14 21:43:43,129 | INFO | ADD new file: X-wing_starfighter.txt
+2026-01-14 21:43:50,476 | INFO | ADD new file: Yoda.txt
+2026-01-14 21:44:40,828 | INFO | === Indexing finished ===
+2026-01-14 21:44:40,828 | INFO | New chunks added: 12532
+2026-01-14 21:44:40,828 | INFO | Total chunks in index: 12532
+2026-01-14 21:44:40,828 | INFO | Errors: 0
+2026-01-14 21:51:33,531 | INFO | === Indexing started ===
+2026-01-14 21:51:33,533 | INFO | Use pytorch device_name: cpu
+2026-01-14 21:51:33,533 | INFO | Load pretrained SentenceTransformer: sentence-transformers/multi-qa-mpnet-base-dot-v1
+2026-01-14 21:51:36,022 | INFO | Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-01-14 21:51:36,098 | INFO | SKIP unchanged: Ahsoka_Tano.txt
+2026-01-14 21:51:36,101 | INFO | SKIP unchanged: Anakin_Skywalker.txt
+2026-01-14 21:51:36,101 | INFO | SKIP unchanged: AT-AT_walker.txt
+2026-01-14 21:51:36,102 | INFO | SKIP unchanged: Battle_of_Endor.txt
+2026-01-14 21:51:36,102 | INFO | SKIP unchanged: Battle_of_Hoth.txt
+2026-01-14 21:51:36,103 | INFO | SKIP unchanged: Battle_of_Yavin.txt
+2026-01-14 21:51:36,104 | INFO | SKIP unchanged: Boba_Fett.txt
+2026-01-14 21:51:36,104 | INFO | SKIP unchanged: C-3PO.txt
+2026-01-14 21:51:36,105 | INFO | SKIP unchanged: Chewbacca.txt
+2026-01-14 21:51:36,106 | INFO | SKIP unchanged: Clone_Wars.txt
+2026-01-14 21:51:36,108 | INFO | SKIP unchanged: Darth_Vader.txt
+2026-01-14 21:51:36,108 | INFO | SKIP unchanged: Death_Star.txt
+2026-01-14 21:51:36,110 | INFO | SKIP unchanged: Galactic_Empire.txt
+2026-01-14 21:51:36,111 | INFO | SKIP unchanged: Han_Solo.txt
+2026-01-14 21:51:36,112 | INFO | SKIP unchanged: Hyperdrive.txt
+2026-01-14 21:51:36,112 | INFO | SKIP unchanged: Hyperspace.txt
+2026-01-14 21:51:36,113 | INFO | SKIP unchanged: Jedi_Order.txt
+2026-01-14 21:51:36,114 | INFO | SKIP unchanged: Leia_Organa.txt
+2026-01-14 21:51:36,115 | INFO | SKIP unchanged: Lightsaber.txt
+2026-01-14 21:51:36,116 | INFO | SKIP unchanged: Luke_Skywalker.txt
+2026-01-14 21:51:36,117 | INFO | SKIP unchanged: Mace_Windu.txt
+2026-01-14 21:51:36,117 | INFO | SKIP unchanged: Millennium_Falcon.txt
+2026-01-14 21:51:36,118 | INFO | SKIP unchanged: Obi-Wan_Kenobi.txt
+2026-01-14 21:51:36,119 | INFO | SKIP unchanged: Order_66.txt
+2026-01-14 21:51:36,120 | INFO | SKIP unchanged: Palpatine.txt
+2026-01-14 21:51:36,120 | INFO | SKIP unchanged: R2-D2.txt
+2026-01-14 21:51:36,121 | INFO | SKIP unchanged: Republic.txt
+2026-01-14 21:51:36,121 | INFO | SKIP unchanged: Star_Destroyer.txt
+2026-01-14 21:51:36,122 | INFO | SKIP unchanged: Stormtrooper.txt
+2026-01-14 21:51:36,122 | INFO | SKIP unchanged: The_Clone_Wars_(TV_series).txt
+2026-01-14 21:51:36,123 | INFO | SKIP unchanged: The_Force.txt
+2026-01-14 21:51:36,123 | INFO | SKIP unchanged: The_Mandalorian.txt
+2026-01-14 21:51:36,124 | INFO | SKIP unchanged: TIE_fighter.txt
+2026-01-14 21:51:36,124 | INFO | SKIP unchanged: X-wing_starfighter.txt
+2026-01-14 21:51:36,125 | INFO | SKIP unchanged: Yoda.txt
+2026-01-14 21:51:36,246 | INFO | === Indexing finished ===
+2026-01-14 21:51:36,246 | INFO | New chunks added: 0
+2026-01-14 21:51:36,246 | INFO | Total chunks in index: 12532
+2026-01-14 21:51:36,248 | INFO | Errors: 0
+2026-01-14 21:52:04,538 | INFO | === Indexing started ===
+2026-01-14 21:52:04,540 | INFO | Use pytorch device_name: cpu
+2026-01-14 21:52:04,540 | INFO | Load pretrained SentenceTransformer: sentence-transformers/multi-qa-mpnet-base-dot-v1
+2026-01-14 21:52:06,920 | INFO | Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-01-14 21:52:06,991 | INFO | SKIP unchanged: Ahsoka_Tano.txt
+2026-01-14 21:52:06,993 | INFO | SKIP unchanged: Anakin_Skywalker.txt
+2026-01-14 21:52:06,994 | INFO | SKIP unchanged: AT-AT_walker.txt
+2026-01-14 21:52:06,994 | INFO | SKIP unchanged: Battle_of_Endor.txt
+2026-01-14 21:52:06,995 | INFO | SKIP unchanged: Battle_of_Hoth.txt
+2026-01-14 21:52:06,995 | INFO | SKIP unchanged: Battle_of_Yavin.txt
+2026-01-14 21:52:06,996 | INFO | SKIP unchanged: Boba_Fett.txt
+2026-01-14 21:52:06,996 | INFO | SKIP unchanged: C-3PO.txt
+2026-01-14 21:52:06,997 | INFO | SKIP unchanged: Chewbacca.txt
+2026-01-14 21:52:06,998 | INFO | SKIP unchanged: Clone_Wars.txt
+2026-01-14 21:52:07,000 | INFO | SKIP unchanged: Darth_Vader.txt
+2026-01-14 21:52:07,001 | INFO | SKIP unchanged: Death_Star.txt
+2026-01-14 21:52:07,001 | INFO | SKIP unchanged: Galactic_Empire.txt
+2026-01-14 21:52:07,002 | INFO | SKIP unchanged: Han_Solo.txt
+2026-01-14 21:52:07,003 | INFO | SKIP unchanged: Hyperdrive.txt
+2026-01-14 21:52:07,003 | INFO | SKIP unchanged: Hyperspace.txt
+2026-01-14 21:52:07,004 | INFO | SKIP unchanged: Jedi_Order.txt
+2026-01-14 21:52:07,005 | INFO | SKIP unchanged: Leia_Organa.txt
+2026-01-14 21:52:07,005 | INFO | SKIP unchanged: Lightsaber.txt
+2026-01-14 21:52:07,007 | INFO | SKIP unchanged: Luke_Skywalker.txt
+2026-01-14 21:52:07,008 | INFO | SKIP unchanged: Mace_Windu.txt
+2026-01-14 21:52:07,008 | INFO | SKIP unchanged: Millennium_Falcon.txt
+2026-01-14 21:52:07,009 | INFO | SKIP unchanged: Obi-Wan_Kenobi.txt
+2026-01-14 21:52:07,010 | INFO | SKIP unchanged: Order_66.txt
+2026-01-14 21:52:07,011 | INFO | SKIP unchanged: Palpatine.txt
+2026-01-14 21:52:07,012 | INFO | SKIP unchanged: R2-D2.txt
+2026-01-14 21:52:07,012 | INFO | SKIP unchanged: Republic.txt
+2026-01-14 21:52:07,013 | INFO | SKIP unchanged: Star_Destroyer.txt
+2026-01-14 21:52:07,013 | INFO | SKIP unchanged: Stormtrooper.txt
+2026-01-14 21:52:07,014 | INFO | SKIP unchanged: The_Clone_Wars_(TV_series).txt
+2026-01-14 21:52:07,014 | INFO | SKIP unchanged: The_Force.txt
+2026-01-14 21:52:07,015 | INFO | SKIP unchanged: The_Mandalorian.txt
+2026-01-14 21:52:07,015 | INFO | SKIP unchanged: TIE_fighter.txt
+2026-01-14 21:52:07,015 | INFO | SKIP unchanged: X-wing_starfighter.txt
+2026-01-14 21:52:07,016 | INFO | ADD new file: Yoda — копия.txt
+2026-01-14 21:52:08,727 | INFO | SKIP unchanged: Yoda.txt
+2026-01-14 21:52:08,736 | INFO | === Indexing finished ===
+2026-01-14 21:52:08,736 | INFO | New chunks added: 1
+2026-01-14 21:52:08,736 | INFO | Total chunks in index: 12533
+2026-01-14 21:52:08,736 | INFO | Errors: 0

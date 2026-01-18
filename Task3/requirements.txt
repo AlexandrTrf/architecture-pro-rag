@@ -1,0 +1,6 @@
+langchain
+chromadb
+sentence-transformers==3.0.1
+langchain-text-splitters
+transformers==4.34.0
+
