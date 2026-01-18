@@ -1,0 +1,44 @@
+@startuml
+skinparam linetype ortho
+skinparam shadowing false
+skinparam package {
+    BorderColor black
+    BackgroundColor #F8F8F8
+}
+
+skinparam node {
+    BackgroundColor #DDEEFF
+    BorderColor black
+    roundCorner 10
+    FontSize 12
+    FontColor black
+    Padding 10
+}
+
+top to bottom direction
+
+actor WindowsScheduler as cron
+
+package "Source" {
+    database "База знаний Star Wars\n(../Task2/knowledge_base)" as KB
+}
+
+package "Pipeline" {
+    node "Скрипт обновления индекса\n(index_updater.py)" as Script
+    file "index_state.json" as Snapshot
+}
+
+package "Storage" {
+    database "Векторная БД ChromaDB\n(./chroma_db)" as Index
+}
+
+package "Logs" {
+    file "Лог работы программы\n(./logs/indexer)" as IndexLog
+}
+cron --> Script : ежедневно в 06:00
+Script --> KB : Сканирование файлов
+Script --> Snapshot : прочесть/обновить
+Script --> Index : эмбеддинги
+Script --> IndexLog : логи
+
+@enduml

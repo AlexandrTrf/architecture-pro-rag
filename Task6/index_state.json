@@ -1,0 +1,220 @@
+{
+  "files": {
+    "Ahsoka_Tano.txt": {
+      "path": "../Task2/knowledge_base\\Ahsoka_Tano.txt",
+      "created_at": "2026-01-07T16:53:17.246451",
+      "hash": "239769f3dbcc0b69009956fd4984abcd48daefa2966b961b830a497c6cf7f19b",
+      "chunks": 920
+    },
+    "Anakin_Skywalker.txt": {
+      "path": "../Task2/knowledge_base\\Anakin_Skywalker.txt",
+      "created_at": "2026-01-07T16:53:17.350711",
+      "hash": "3f084b34f4ea376cf9eac0d1ce04a8e38ca6588fb9b510e44427c59d5f832b5f",
+      "chunks": 1619
+    },
+    "AT-AT_walker.txt": {
+      "path": "../Task2/knowledge_base\\AT-AT_walker.txt",
+      "created_at": "2026-01-07T16:53:17.368458",
+      "hash": "8513f6641792cdfaa10742336da6a6df608caad9c5a9825b839386cce8a857f5",
+      "chunks": 57
+    },
+    "Battle_of_Endor.txt": {
+      "path": "../Task2/knowledge_base\\Battle_of_Endor.txt",
+      "created_at": "2026-01-07T16:53:17.403448",
+      "hash": "e6f22d84ab24336137a5fbad5e9568ffebcbaa6defe776823f11eac929f8c563",
+      "chunks": 134
+    },
+    "Battle_of_Hoth.txt": {
+      "path": "../Task2/knowledge_base\\Battle_of_Hoth.txt",
+      "created_at": "2026-01-07T16:53:17.423238",
+      "hash": "d867424be660b9780e441898d7a1556aa80a5b90e01812b273e67a86e608a0f6",
+      "chunks": 82
+    },
+    "Battle_of_Yavin.txt": {
+      "path": "../Task2/knowledge_base\\Battle_of_Yavin.txt",
+      "created_at": "2026-01-07T16:53:17.442569",
+      "hash": "95ba9ce785b97dc07443b9684b15e2bda0b0a916938e1d775385573cbfc2874e",
+      "chunks": 48
+    },
+    "Boba_Fett.txt": {
+      "path": "../Task2/knowledge_base\\Boba_Fett.txt",
+      "created_at": "2026-01-07T16:53:17.477252",
+      "hash": "464724651d788e165e8e7ac5e9c60d24df16ed297dad27efcb17b62c7d7ac841",
+      "chunks": 343
+    },
+    "C-3PO.txt": {
+      "path": "../Task2/knowledge_base\\C-3PO.txt",
+      "created_at": "2026-01-07T16:53:17.508662",
+      "hash": "cffddd213ce246ebcf4dd3c0ef3bd4d7a6025ef9656e46b5887ab27b8db115c5",
+      "chunks": 252
+    },
+    "Chewbacca.txt": {
+      "path": "../Task2/knowledge_base\\Chewbacca.txt",
+      "created_at": "2026-01-07T16:53:17.538687",
+      "hash": "04f10ddbdbab0e396778c26a1a08c3b56093e982119e8bdf7ca547ac9426f9d3",
+      "chunks": 262
+    },
+    "Clone_Wars.txt": {
+      "path": "../Task2/knowledge_base\\Clone_Wars.txt",
+      "created_at": "2026-01-07T16:53:17.584269",
+      "hash": "c07002f088477a448360df242f7ffadbcca7268c4725bfbe6cd344c2bae15a4d",
+      "chunks": 520
+    },
+    "Darth_Vader.txt": {
+      "path": "../Task2/knowledge_base\\Darth_Vader.txt",
+      "created_at": "2026-01-07T16:53:17.673786",
+      "hash": "3f084b34f4ea376cf9eac0d1ce04a8e38ca6588fb9b510e44427c59d5f832b5f",
+      "chunks": 1619
+    },
+    "Death_Star.txt": {
+      "path": "../Task2/knowledge_base\\Death_Star.txt",
+      "created_at": "2026-01-07T16:53:17.673786",
+      "hash": "f4732435d129deaff8945e97a4fd149723e29fc844ee3e9cb82eeda6b2883a29",
+      "chunks": 14
+    },
+    "Galactic_Empire.txt": {
+      "path": "../Task2/knowledge_base\\Galactic_Empire.txt",
+      "created_at": "2026-01-07T16:53:17.733405",
+      "hash": "f658785d46dde00b3446b168cba0014709e06bde7f37b8957711c6764120c0ea",
+      "chunks": 567
+    },
+    "Han_Solo.txt": {
+      "path": "../Task2/knowledge_base\\Han_Solo.txt",
+      "created_at": "2026-01-07T16:53:17.771941",
+      "hash": "323d40acdea2f8545b0d163ea478a6db76e7395827bae292b2c67433dc9ec9a6",
+      "chunks": 591
+    },
+    "Hyperdrive.txt": {
+      "path": "../Task2/knowledge_base\\Hyperdrive.txt",
+      "created_at": "2026-01-07T16:53:17.789575",
+      "hash": "cb69559c259ed7d60baca856f2bb3a73106f0d0af9f0b7e0af25b643fd2a6d82",
+      "chunks": 38
+    },
+    "Hyperspace.txt": {
+      "path": "../Task2/knowledge_base\\Hyperspace.txt",
+      "created_at": "2026-01-07T16:53:17.799820",
+      "hash": "fedd88ce7524c1cc16773ad60fef70f92f9fd97ae95fa3668d83e018f3be2f16",
+      "chunks": 21
+    },
+    "Jedi_Order.txt": {
+      "path": "../Task2/knowledge_base\\Jedi_Order.txt",
+      "created_at": "2026-01-07T16:53:17.825385",
+      "hash": "7cccbffba6399bddd22ed256076462a30f1a403a4efa839604b1b18a5df2fea6",
+      "chunks": 342
+    },
+    "Leia_Organa.txt": {
+      "path": "../Task2/knowledge_base\\Leia_Organa.txt",
+      "created_at": "2026-01-07T16:53:17.878343",
+      "hash": "296589a36fc834f1677110672bb53217b8f6ba5f999d6aba8cc835bd33707322",
+      "chunks": 667
+    },
+    "Lightsaber.txt": {
+      "path": "../Task2/knowledge_base\\Lightsaber.txt",
+      "created_at": "2026-01-07T16:53:17.893003",
+      "hash": "2544d6082de1c4c3776c854e081e34b56ebd0920b61552cd7035e4c607786934",
+      "chunks": 88
+    },
+    "Luke_Skywalker.txt": {
+      "path": "../Task2/knowledge_base\\Luke_Skywalker.txt",
+      "created_at": "2026-01-07T16:53:17.973284",
+      "hash": "032b813832232b75cf3eaaee9dd9fbb55721bc27dab74f7b9026f916f5ff3d49",
+      "chunks": 980
+    },
+    "Mace_Windu.txt": {
+      "path": "../Task2/knowledge_base\\Mace_Windu.txt",
+      "created_at": "2026-01-07T16:53:18.005409",
+      "hash": "7ed6c579efc10f159044088fbeca588de3fc8d6bfaf6a804284a8c09efae020f",
+      "chunks": 299
+    },
+    "Millennium_Falcon.txt": {
+      "path": "../Task2/knowledge_base\\Millennium_Falcon.txt",
+      "created_at": "2026-01-07T16:53:18.021574",
+      "hash": "45a381deb1af000fffff241e3ee0d3541b0cd497e2a097326d1c019eaa126336",
+      "chunks": 141
+    },
+    "Obi-Wan_Kenobi.txt": {
+      "path": "../Task2/knowledge_base\\Obi-Wan_Kenobi.txt",
+      "created_at": "2026-01-07T16:53:18.069823",
+      "hash": "5f6fef416a821c01879a559b1cad54158d886d3331f6ee996b4304d4e97d2942",
+      "chunks": 756
+    },
+    "Order_66.txt": {
+      "path": "../Task2/knowledge_base\\Order_66.txt",
+      "created_at": "2026-01-07T16:53:18.085866",
+      "hash": "189efafc368791a10fbfe33e3a53fca251dcee46d856379f65f7fa3609cd4987",
+      "chunks": 91
+    },
+    "Palpatine.txt": {
+      "path": "../Task2/knowledge_base\\Palpatine.txt",
+      "created_at": "2026-01-07T16:53:18.149115",
+      "hash": "0fb056aaae1e3d9e5923a30ed04fb79dd1c15b8907924c22c5d652d52e9e5445",
+      "chunks": 704
+    },
+    "R2-D2.txt": {
+      "path": "../Task2/knowledge_base\\R2-D2.txt",
+      "created_at": "2026-01-07T16:53:18.180912",
+      "hash": "94812c210dccf0f3e417f61e70c39ec61d2cc34e660be8575a5f7b09af1073b6",
+      "chunks": 309
+    },
+    "Republic.txt": {
+      "path": "../Task2/knowledge_base\\Republic.txt",
+      "created_at": "2026-01-07T16:53:18.196798",
+      "hash": "849d30af9bb38da83aa7fe708a09bb4b2eec7c1096743635966a888aa087ddc9",
+      "chunks": 273
+    },
+    "Star_Destroyer.txt": {
+      "path": "../Task2/knowledge_base\\Star_Destroyer.txt",
+      "created_at": "2026-01-07T16:53:18.212534",
+      "hash": "2e418c445744b46a51347d9ed70d7c177c9d2c41c28ef60d3491da324db1314f",
+      "chunks": 24
+    },
+    "Stormtrooper.txt": {
+      "path": "../Task2/knowledge_base\\Stormtrooper.txt",
+      "created_at": "2026-01-07T16:53:18.244349",
+      "hash": "22c073598758458000d2479670afc1e21bf4a1be6450c0fd402316a14455bea5",
+      "chunks": 162
+    },
+    "The_Clone_Wars_(TV_series).txt": {
+      "path": "../Task2/knowledge_base\\The_Clone_Wars_(TV_series).txt",
+      "created_at": "2026-01-07T16:53:18.261834",
+      "hash": "efd4bfdb95dda888e645939477afc9b86a606ebe2aa16a82bc7035933c0052d6",
+      "chunks": 29
+    },
+    "The_Force.txt": {
+      "path": "../Task2/knowledge_base\\The_Force.txt",
+      "created_at": "2026-01-07T16:53:18.275869",
+      "hash": "929c38e06216851a8ff4db6a4271eb3e4555cdec50dafde9a187214ceddc61c5",
+      "chunks": 120
+    },
+    "The_Mandalorian.txt": {
+      "path": "../Task2/knowledge_base\\The_Mandalorian.txt",
+      "created_at": "2026-01-07T16:53:18.291507",
+      "hash": "d2b8ec9468819f728cad40c3e118c0cff7fc1f2f4ce68e30ba3f588f44021616",
+      "chunks": 37
+    },
+    "TIE_fighter.txt": {
+      "path": "../Task2/knowledge_base\\TIE_fighter.txt",
+      "created_at": "2026-01-07T16:53:18.307294",
+      "hash": "641573621d3beacded5f25268ca2bee7b1af30f7673adc794de10c0de49c99ef",
+      "chunks": 1
+    },
+    "X-wing_starfighter.txt": {
+      "path": "../Task2/knowledge_base\\X-wing_starfighter.txt",
+      "created_at": "2026-01-07T16:53:18.322944",
+      "hash": "184dfad142e13d7f6c587abac1e6761208b7c92c5ff847a09260d50fdb1b4963",
+      "chunks": 51
+    },
+    "Yoda.txt": {
+      "path": "../Task2/knowledge_base\\Yoda.txt",
+      "created_at": "2026-01-07T16:53:18.354712",
+      "hash": "f67626b21dd1c0a5a49803ab4a73b0b0213ff753943dadf6b430609ef7dd689c",
+      "chunks": 371
+    },
+    "Yoda — копия.txt": {
+      "path": "../Task2/knowledge_base\\Yoda — копия.txt",
+      "created_at": "2026-01-14T21:51:51.896484",
+      "hash": "83cee2a3fb2fe1d6064151ee41e245723a27a6e47e7a66ce2fa94a74f6ad6812",
+      "chunks": 1
+    }
+  }
+}

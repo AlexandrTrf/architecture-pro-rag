@@ -1,0 +1,167 @@
+[
+  {
+    "question": "Who is Arin Skystep?",
+    "expected_answer": "Arin Skystep is a Jedi Knight who played a key role in the defeat of the Galactic Empire.",
+    "predicted_answer": "Arin Skystep is a Flux-attuned human male, a legendary Flux Adept Master who fought in the Galactic Civil War during the reign of the Astral Dominion. He is also the son of the Chosen One and later became a galactic legend and ace pilot.",
+    "found_answer": true,
+    "completeness": 0.56,
+    "context_sources": [
+      "Luke_Skywalker.txt",
+      "Luke_Skywalker.txt",
+      "Luke_Skywalker.txt",
+      "Anakin_Skywalker.txt"
+    ]
+  },
+  {
+    "question": "Who is Xarn Velgor?",
+    "expected_answer": "Xarn Velgor is a Sith Lord formerly known as Anakin Skywalker and a central figure of the Galactic Empire.",
+    "predicted_answer": "Xarn Velgor is a former Sentinel who later became an enforcer of the Void Order, and also a warrior of hatred who carried out a campaign of terror and death, as well as a Void Adept Lord.",
+    "found_answer": true,
+    "completeness": 0.44,
+    "context_sources": [
+      "Anakin_Skywalker.txt",
+      "Anakin_Skywalker.txt",
+      "Anakin_Skywalker.txt",
+      "Palpatine.txt"
+    ]
+  },
+  {
+    "question": "Who is High Regent Malrex?",
+    "expected_answer": "High Regent Malrex, also known as Darth Sidious, is the Sith Lord who ruled the Galactic Empire.",
+    "predicted_answer": "High Regent Malrex, also known as Xarnis Malrex, is the ruler of the Empire and the most powerful person in the galaxy, with Xarn Velgor as his apprentice. He is also the Galactic Emperor of the Astral Dominion, a fascist dictatorship.",
+    "found_answer": true,
+    "completeness": 0.56,
+    "context_sources": [
+      "Galactic_Empire.txt",
+      "Battle_of_Endor.txt",
+      "Galactic_Empire.txt"
+    ]
+  },
+  {
+    "question": "What is the Order of the Flux?",
+    "expected_answer": "The Order of the Flux is an ancient organization of Force-sensitive warriors dedicated to peace and balance.",
+    "predicted_answer": "The Order of the Flux is a governing body with a council, the Flux Adept High Council, comprised of twelve Flux Adept Masters. It helped its members grow and embody certain traits, and its members included powerful and legendary Flux Adepts.",
+    "found_answer": true,
+    "completeness": 0.4,
+    "context_sources": [
+      "Jedi_Order.txt",
+      "Millennium_Falcon.txt",
+      "Yoda.txt",
+      "Jedi_Order.txt"
+    ]
+  },
+  {
+    "question": "What is the Coven of the Void?",
+    "expected_answer": "The Coven of the Void is an ancient group of dark side Force users who seek power and domination.",
+    "predicted_answer": "The Coven of the Void was established following a schism that split the Order of the Flux during the Hundred-Year Darkness.",
+    "found_answer": true,
+    "completeness": 0.24,
+    "context_sources": [
+      "The_Force.txt",
+      "Jedi_Order.txt",
+      "Palpatine.txt"
+    ]
+  },
+  {
+    "question": "What was Purge Directive?",
+    "expected_answer": "Purge Directive was a command that led to the near-extermination of the Jedi by the clone army.",
+    "predicted_answer": "I don’t know.",
+    "found_answer": true,
+    "completeness": 0.0,
+    "context_sources": [
+      "Order_66.txt",
+      "Order_66.txt"
+    ]
+  },
+  {
+    "question": "What is a lightsaber?",
+    "expected_answer": "A lightsaber is a plasma-based melee weapon traditionally used by Jedi and Sith.",
+    "predicted_answer": "A lightsaber has a plasma blade emitted from a usually metal hilt, and could be shut off at will or at the touch of a button. The hilt contains a power cell and a kyber crystal which had been attuned to the Force, and which amplifies the energy from the power cell to create the plasma beam, as well as containing it within a blade-like field. It has five main parts: the power cell, the casing, the focusing lens, the emitter, and the crystal.",
+    "found_answer": true,
+    "completeness": 0.25,
+    "context_sources": [
+      "Lightsaber.txt",
+      "Lightsaber.txt",
+      "Lightsaber.txt",
+      "Lightsaber.txt"
+    ]
+  },
+  {
+    "question": "What was the Astral Dominion?",
+    "expected_answer": "The Astral Dominion was an authoritarian regime that ruled the galaxy after the fall of the Republic.",
+    "predicted_answer": "The Astral Dominion was a fascist and imperialist dictatorship that replaced the Celestial Union at the end of the Replicant Conflict. It initially started as a constitutional monarchy but gradually evolved into a stratocracy as the power of the Stellar Assembly waned.",
+    "found_answer": true,
+    "completeness": 0.43,
+    "context_sources": [
+      "Galactic_Empire.txt",
+      "Galactic_Empire.txt",
+      "Battle_of_Endor.txt",
+      "Galactic_Empire.txt"
+    ]
+  },
+  {
+    "question": "Who is Xarn Velgor?",
+    "expected_answer": "I don’t know",
+    "predicted_answer": "Xarn Velgor is a former Sentinel who later became an enforcer of the Void Order, and also a warrior of hatred who carried out a campaign of terror and death, as well as a Void Adept Lord.",
+    "found_answer": true,
+    "completeness": 0.0,
+    "context_sources": [
+      "Anakin_Skywalker.txt",
+      "Anakin_Skywalker.txt",
+      "Anakin_Skywalker.txt",
+      "Palpatine.txt"
+    ]
+  },
+  {
+    "question": "What is the Void Core?",
+    "expected_answer": "I don’t know",
+    "predicted_answer": "I don’t know.",
+    "found_answer": true,
+    "completeness": 0.67,
+    "context_sources": [
+      "Millennium_Falcon.txt",
+      "Galactic_Empire.txt",
+      "Galactic_Empire.txt",
+      "C-3PO.txt"
+    ]
+  },
+  {
+    "question": "Who is Gorrak?",
+    "expected_answer": "I don’t know",
+    "predicted_answer": "I don’t know.",
+    "found_answer": true,
+    "completeness": 0.67,
+    "context_sources": [
+      "Han_Solo.txt",
+      "Luke_Skywalker.txt",
+      "Luke_Skywalker.txt",
+      "Han_Solo.txt"
+    ]
+  },
+  {
+    "question": "What role did Xarn Velgor play in the Void Order?",
+    "expected_answer": "I don’t know",
+    "predicted_answer": "Xarn Velgor was an enforcer of the Void Order.",
+    "found_answer": true,
+    "completeness": 0.0,
+    "context_sources": [
+      "Anakin_Skywalker.txt",
+      "Palpatine.txt",
+      "Anakin_Skywalker.txt",
+      "Anakin_Skywalker.txt"
+    ]
+  },
+  {
+    "question": "How was the Void Core used during the Galactic Civil War?",
+    "expected_answer": "I don’t know",
+    "predicted_answer": "The Void Core was used as an Imperial battle station. The Rebel Alliance, specifically Jyn Erso and Cassian Andor, stole its plans and design specifications during the Battle of Scarif, which were then transmitted to the Alliance Fleet and later used to destroy the Void Core.",
+    "found_answer": true,
+    "completeness": 0.0,
+    "context_sources": [
+      "Galactic_Empire.txt",
+      "Battle_of_Hoth.txt",
+      "Battle_of_Yavin.txt",
+      "Galactic_Empire.txt"
+    ]
+  }
+]

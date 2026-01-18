@@ -1,0 +1,46 @@
+@startuml
+title RAG Pipeline Request and Evaluation Sequence
+
+participant TestScript as "Test Script"
+participant RagBot as "Rag Pipeline"
+participant Chroma as "Chroma Index"
+participant LLM as "LLM"
+participant Logs as "Logs_JSONL"
+
+' 1. Test Script инициирует запрос
+TestScript -> RagBot: ask(query)
+
+' 2. Забор контекста
+RagBot -> Chroma: retrieve_chunks(query, n=MAX_CHUNKS)
+alt empty_index
+    Chroma --> RagBot: []
+    RagBot --> TestScript: "I don't know."
+else chunks_found
+    Chroma --> RagBot: list of chunks
+end
+
+' 3. Формирование prompt
+RagBot -> RagBot: build_user_message(query, chunks)
+
+' 4. Генерация ответа через LLM
+RagBot -> LLM: query_llm(system_instruction, user_message)
+LLM --> RagBot: actual_answer
+RagBot -> TestScript: answer
+
+
+
+' 5. Оценка ответа через LLM
+TestScript -> TestScript: evaluate_answer(answer, expected_answer)
+
+' 6. Запись в лог
+TestScript -> Logs: Append log entry
+note over Logs
+ question
+ expected_answer
+ predicted_answer
+ found_answer
+ completeness
+ context_sources
+end note
+
+@enduml
